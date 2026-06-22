@@ -1,0 +1,28 @@
+<div class="input-group">
+    <input type="text"
+           class="form-control" 
+           placeholder="Search for..."
+           @bind-value="inventoryNameToSearch"/>
+    <button type="button" class="btn-success input-group-text" @onclick="OnSearch">Search</button> 
+</div>
+
+<br/>
+
+@inventoryNameToSearch
+
+
+@code {
+    private string inventoryNameToSearch = string.Empty;
+    
+    [Parameter]
+    public EventCallback<string> OnSearchInventory { get; set; }
+
+    private async Task OnSearch()
+    {
+        Console.WriteLine($"Searching for: {inventoryNameToSearch}");
+        
+        await OnSearchInventory.InvokeAsync(inventoryNameToSearch);
+        
+    }
+
+}

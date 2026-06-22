@@ -1,0 +1,33 @@
+@page "/inventories"
+@rendermode InteractiveServer
+@inject NavigationManager NavigationManager
+<h3>Inventory List</h3>
+
+<br/>
+
+<SearchInventoryComponent OnSearchInventory="OnInventorySearch"></SearchInventoryComponent>
+
+
+<br/>
+
+<InventoryListComponent SearchTerm="@searchTerm"></InventoryListComponent>
+<br/>
+<button type = "button" class = "btn btn-primary" @onclick="AddInventory">Add Inventory</button>
+
+@code {
+
+    private string searchTerm;
+    
+    private void OnInventorySearch(string searchTerm)
+    {
+        // Console.WriteLine($"SearchTerm in OnInventorySearch: {searchTerm}");
+        this.searchTerm = searchTerm;    
+        
+    }
+
+    private void AddInventory()
+    {
+        NavigationManager.NavigateTo("/inventory/add");
+    }
+
+}
