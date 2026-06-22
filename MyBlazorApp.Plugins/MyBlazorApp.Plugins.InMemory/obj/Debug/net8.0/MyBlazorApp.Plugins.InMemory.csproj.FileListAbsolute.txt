@@ -1,0 +1,17 @@
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/bin/Debug/net8.0/MyBlazorApp.Plugins.InMemory.deps.json
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/bin/Debug/net8.0/MyBlazorApp.Plugins.InMemory.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/bin/Debug/net8.0/MyBlazorApp.Plugins.InMemory.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/bin/Debug/net8.0/MyBlazorApp.Entity.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/bin/Debug/net8.0/MyBlazorApp.UseCases.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/bin/Debug/net8.0/MyBlazorApp.Entity.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/bin/Debug/net8.0/MyBlazorApp.UseCases.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/MyBlazorApp.Plugins.InMemory.csproj.AssemblyReference.cache
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/MyBlazorApp.Plugins.InMemory.GeneratedMSBuildEditorConfig.editorconfig
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/MyBlazorApp.Plugins.InMemory.AssemblyInfoInputs.cache
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/MyBlazorApp.Plugins.InMemory.AssemblyInfo.cs
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/MyBlazorApp.Plugins.InMemory.csproj.CoreCompileInputs.cache
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/MyBlazorApp.Plugins.InMemory.csproj.CopyComplete
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/MyBlazorApp.Plugins.InMemory.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/refint/MyBlazorApp.Plugins.InMemory.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/MyBlazorApp.Plugins.InMemory.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/Debug/net8.0/ref/MyBlazorApp.Plugins.InMemory.dll

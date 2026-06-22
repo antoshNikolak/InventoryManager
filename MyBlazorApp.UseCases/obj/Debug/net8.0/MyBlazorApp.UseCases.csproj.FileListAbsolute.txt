@@ -1,0 +1,15 @@
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/bin/Debug/net8.0/MyBlazorApp.UseCases.deps.json
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/bin/Debug/net8.0/MyBlazorApp.UseCases.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/bin/Debug/net8.0/MyBlazorApp.UseCases.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/bin/Debug/net8.0/MyBlazorApp.Entity.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/bin/Debug/net8.0/MyBlazorApp.Entity.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/MyBlazorApp.UseCases.csproj.AssemblyReference.cache
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/MyBlazorApp.UseCases.GeneratedMSBuildEditorConfig.editorconfig
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/MyBlazorApp.UseCases.AssemblyInfoInputs.cache
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/MyBlazorApp.UseCases.AssemblyInfo.cs
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/MyBlazorApp.UseCases.csproj.CoreCompileInputs.cache
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/MyBlazorApp.UseCases.csproj.CopyComplete
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/MyBlazorApp.UseCases.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/refint/MyBlazorApp.UseCases.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/MyBlazorApp.UseCases.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/obj/Debug/net8.0/ref/MyBlazorApp.UseCases.dll

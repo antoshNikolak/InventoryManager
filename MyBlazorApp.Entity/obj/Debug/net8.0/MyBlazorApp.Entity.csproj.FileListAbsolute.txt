@@ -1,0 +1,11 @@
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/bin/Debug/net8.0/MyBlazorApp.Entity.deps.json
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/bin/Debug/net8.0/MyBlazorApp.Entity.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/bin/Debug/net8.0/MyBlazorApp.Entity.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/obj/Debug/net8.0/MyBlazorApp.Entity.GeneratedMSBuildEditorConfig.editorconfig
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/obj/Debug/net8.0/MyBlazorApp.Entity.AssemblyInfoInputs.cache
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/obj/Debug/net8.0/MyBlazorApp.Entity.AssemblyInfo.cs
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/obj/Debug/net8.0/MyBlazorApp.Entity.csproj.CoreCompileInputs.cache
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/obj/Debug/net8.0/MyBlazorApp.Entity.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/obj/Debug/net8.0/refint/MyBlazorApp.Entity.dll
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/obj/Debug/net8.0/MyBlazorApp.Entity.pdb
+/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/obj/Debug/net8.0/ref/MyBlazorApp.Entity.dll

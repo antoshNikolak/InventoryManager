@@ -1,0 +1,111 @@
+{
+  "version": 3,
+  "targets": {
+    "net8.0": {
+      "MyBlazorApp.Entity/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "compile": {
+          "bin/placeholder/MyBlazorApp.Entity.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/MyBlazorApp.Entity.dll": {}
+        }
+      },
+      "MyBlazorApp.UseCases/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v8.0",
+        "dependencies": {
+          "MyBlazorApp.Entity": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/MyBlazorApp.UseCases.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/MyBlazorApp.UseCases.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MyBlazorApp.Entity/1.0.0": {
+      "type": "project",
+      "path": "../../MyBlazorApp.Entity/MyBlazorApp.Entity.csproj",
+      "msbuildProject": "../../MyBlazorApp.Entity/MyBlazorApp.Entity.csproj"
+    },
+    "MyBlazorApp.UseCases/1.0.0": {
+      "type": "project",
+      "path": "../../MyBlazorApp.UseCases/MyBlazorApp.UseCases.csproj",
+      "msbuildProject": "../../MyBlazorApp.UseCases/MyBlazorApp.UseCases.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "MyBlazorApp.Entity >= 1.0.0",
+      "MyBlazorApp.UseCases >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "/home/antoni-nikolak/.nuget/packages/": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/MyBlazorApp.Plugins.InMemory.csproj",
+      "projectName": "MyBlazorApp.Plugins.InMemory",
+      "projectPath": "/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/MyBlazorApp.Plugins.InMemory.csproj",
+      "packagesPath": "/home/antoni-nikolak/.nuget/packages/",
+      "outputPath": "/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Plugins/MyBlazorApp.Plugins.InMemory/obj/",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "/home/antoni-nikolak/.nuget/NuGet/NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "projectReferences": {
+            "/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/MyBlazorApp.Entity.csproj": {
+              "projectPath": "/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.Entity/MyBlazorApp.Entity.csproj"
+            },
+            "/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/MyBlazorApp.UseCases.csproj": {
+              "projectPath": "/home/antoni-nikolak/Documents/learn-blazor/MyBlazorApp.UseCases/MyBlazorApp.UseCases.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net8.0": {
+        "targetAlias": "net8.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "/usr/lib/dotnet/sdk/8.0.127/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
